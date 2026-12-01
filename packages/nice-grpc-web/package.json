@@ -53,7 +53,7 @@
     "@types/tmp": "^0.2.3",
     "@types/ws": "^8.5.14",
     "@wdio/browser-runner": "~9.15.0",
-    "@wdio/browserstack-service": "^9.2.6",
+    "@wdio/browserstack-service": "^10.0.1",
     "@wdio/cli": "^9.21.1",
     "@wdio/mocha-framework": "^10.2.0",
     "@wdio/spec-reporter": "^10.2.0",
