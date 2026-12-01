@@ -9755,10 +9755,10 @@ ts-error@^1.0.6:
   resolved "https://registry.yarnpkg.com/ts-error/-/ts-error-1.0.6.tgz#277496f2a28de6c184cfce8dfd5cdd03a4e6b0fc"
   integrity sha512-tLJxacIQUM82IR7JO1UUkKlYuUTmoY9HBJAmNWFzheSlDS5SPMcNIepejHJa4BpPQLAcbRhRf3GDJzyj6rbKvA==
 
-ts-poet@^6.12.0:
-  version "6.12.0"
-  resolved "https://registry.yarnpkg.com/ts-poet/-/ts-poet-6.12.0.tgz#f28eb91778fdff8e1b264600c7ddddb40cd39d84"
-  integrity sha512-xo+iRNMWqyvXpFTaOAvLPA5QAWO6TZrSUs5s4Odaya3epqofBu/fMLHEWl8jPmjhA0s9sgj9sNvF1BmaQlmQkA==
+ts-poet@^6.12.1:
+  version "6.12.1"
+  resolved "https://registry.yarnpkg.com/ts-poet/-/ts-poet-6.12.1.tgz#b50104a148e15af91bf9086db12d307dcf5d7cf8"
+  integrity sha512-N/5xnO/ugx3C9Wfibfnkv48dyzn8iNce1kuhh8tpDG7bDfij4H7agPBKyxAKU6v4VfRvQZEulmSVinvGT2Qmwg==
   dependencies:
     dprint-node "^1.0.8"
 
@@ -9770,13 +9770,13 @@ ts-proto-descriptors@2.1.0:
     "@bufbuild/protobuf" "^2.0.0"
 
 ts-proto@^2.5.1:
-  version "2.18.3"
-  resolved "https://registry.yarnpkg.com/ts-proto/-/ts-proto-2.18.3.tgz#74ed2352a532bd96317dd7bd7d0ccbfc6a748898"
-  integrity sha512-Dgfmhf8ltdQZwWPGX0f+XdIprdbAA7iRFsjj4PCflDXP8WTtKZGCjm92/pUlRcHuQy8WGtwbvNh8sthwtdvzBw==
+  version "2.23.9"
+  resolved "https://registry.yarnpkg.com/ts-proto/-/ts-proto-2.23.9.tgz#748e677b39325dc0a849dea2cb9b4bb6d2c3fac9"
+  integrity sha512-6oHtCJ4LsQb2NIxDmX3TGtfZty/RH7Bcc806e0pa2gQMoaU7s4um1M6N1PSJGK4PCJvPYe2l2mzGQdCbiVeFsQ==
   dependencies:
     "@bufbuild/protobuf" "^2.14.1"
     case-anything "^2.1.13"
-    ts-poet "^6.12.0"
+    ts-poet "^6.12.1"
     ts-proto-descriptors "2.1.0"
 
 ts-protoc-gen@^0.15.0:
