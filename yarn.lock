@@ -4039,10 +4039,10 @@ chownr@^3.0.0:
   resolved "https://registry.yarnpkg.com/chownr/-/chownr-3.0.0.tgz#9855e64ecd240a9cc4267ce8a4aa5d24a1da15e4"
   integrity sha512-+IxzY9BZOQd/XuYPRmrvEVjF/nqj5kgT4kEq7VofrDoM1MxoRjEWkrCC3EtLi59TVawxTAn+orJwFQcrqEN1+g==
 
-chromedriver@^156.0.0:
-  version "156.0.0"
-  resolved "https://registry.yarnpkg.com/chromedriver/-/chromedriver-156.0.0.tgz#bf4b22f42a5e31c49672be505ce199be3c402369"
-  integrity sha512-C1YDo5DHMNdQ5w5i4lz9htZ7ZQPnLTkQcnaQio8NKN1nPudJXhervWf9rr1othlT58QGTNVLhDDjp9Jel0kQLQ==
+chromedriver@^158.0.1:
+  version "158.0.1"
+  resolved "https://registry.yarnpkg.com/chromedriver/-/chromedriver-158.0.1.tgz#22f77cb416a0433c06f4643d178ff57f8dcc5493"
+  integrity sha512-ukvmKkxI0q4jYBDcrV5OL+TKxjiTNEiBVUKkMmZeiTFsox+Adqs0qnfNuFFV57g+Rz+1iTb1CHR8sVc+U8MFYw==
   dependencies:
     "@testim/chrome-version" "^1.1.4"
     adm-zip "^0.6.0"
