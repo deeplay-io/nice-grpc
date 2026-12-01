@@ -188,14 +188,6 @@
   resolved "https://registry.yarnpkg.com/@balena/dockerignore/-/dockerignore-1.0.2.tgz#9ffe4726915251e8eb69f44ef3547e0da2c03e0d"
   integrity sha512-wMue2Sy4GAVTk6Ic4tJVcnfdau+gx2EnG7S+uAEe+TWJFqE4YoWN4/H8MSLj4eYJKxGg26lZwboEniNiNwZQ6Q==
 
-"@browserstack/ai-sdk-node@1.5.17":
-  version "1.5.17"
-  resolved "https://registry.yarnpkg.com/@browserstack/ai-sdk-node/-/ai-sdk-node-1.5.17.tgz#3666b01f7f16fe7b7ca0e12c251c77c40a6bb8e5"
-  integrity sha512-odjnFulpBeF64UGHA+bIxkIcALYvEPznTl4U0hRT1AFfn4FqT+4wQdPBYnSnlc2XWTedv4zCDvbp4AFrtKXHEw==
-  dependencies:
-    axios "^1.7.4"
-    uuid "9.0.1"
-
 "@bufbuild/protobuf@^2.0.0", "@bufbuild/protobuf@^2.14.1", "@bufbuild/protobuf@^2.2.5", "@bufbuild/protobuf@^2.5.2":
   version "2.16.0"
   resolved "https://registry.yarnpkg.com/@bufbuild/protobuf/-/protobuf-2.16.0.tgz#130eff69a232f29fb4e2b3f8ebbb0b3e0adf5a36"
@@ -1975,10 +1967,10 @@
     "@percy/sdk-utils" "^1.30.9"
     node-request-interceptor "^0.6.3"
 
-"@percy/webdriverio@^3.3.4":
-  version "3.3.4"
-  resolved "https://registry.yarnpkg.com/@percy/webdriverio/-/webdriverio-3.3.4.tgz#88aa5716ce7488406700d0f590a408f103272a08"
-  integrity sha512-SoRkeZO2cUzgvjtf5uWULqW2JXgUhZL2tEgAKqpccfu2hBYw4CerR/SqdZBtgXiP5n/5CeHv5cPbU3hDpP4jVA==
+"@percy/webdriverio@^3.3.5":
+  version "3.3.5"
+  resolved "https://registry.yarnpkg.com/@percy/webdriverio/-/webdriverio-3.3.5.tgz#60feb5f7b616a367b79457bdb016e8129767f1d2"
+  integrity sha512-tlx5MyT1S6BseukI/z81En5nTbuI8IzIC8uqnigAdK5OGunqcRK7Rv8LvIlkGej8jsKjl90nOx+eWzLTt5tGfg==
   dependencies:
     "@percy/sdk-utils" "^1.32.0"
 
@@ -2698,6 +2690,11 @@
   resolved "https://registry.yarnpkg.com/@types/parse-path/-/parse-path-7.0.3.tgz#cec2da2834ab58eb2eb579122d9a1fc13bd7ef36"
   integrity sha512-LriObC2+KYZD3FzCrgWGv/qufdUy4eXrxcLgQMfYXgPbLIecKIsVBaQgUPmxSSLcjmYbDTQbMgr6qr6l/eb7Bg==
 
+"@types/sinonjs__fake-timers@^15.0.1":
+  version "15.0.1"
+  resolved "https://registry.yarnpkg.com/@types/sinonjs__fake-timers/-/sinonjs__fake-timers-15.0.1.tgz#49f731d9453f52d64dd79f5a5626c1cf1b81bea4"
+  integrity sha512-Ko2tjWJq8oozHzHV+reuvS5KYIRAokHnGbDwGh/J64LntgpbuylF74ipEL24HCyRjf9FOlBiBHWBR1RlVKsI1w==
+
 "@types/sinonjs__fake-timers@^8.1.5":
   version "8.1.5"
   resolved "https://registry.yarnpkg.com/@types/sinonjs__fake-timers/-/sinonjs__fake-timers-8.1.5.tgz#5fd3592ff10c1e9695d377020c033116cc2889f2"
@@ -2912,21 +2909,20 @@
     "@stencil/core" "^4.20.0"
     unimport "^3.10.0"
 
-"@wdio/browserstack-service@^9.2.6":
-  version "9.42.0"
-  resolved "https://registry.yarnpkg.com/@wdio/browserstack-service/-/browserstack-service-9.42.0.tgz#2941cd40a485827a7aa7e7af88b26e092974fdfa"
-  integrity sha512-gbTEBXVDJg6IsH0v3UDTrvFuWw9Neh831VDriZ5eA8Rw4D+th+RZA4ZBvGDGIFa9H/ryHMmPiSYDy7NeQlDiZA==
+"@wdio/browserstack-service@^10.0.1":
+  version "10.0.1"
+  resolved "https://registry.yarnpkg.com/@wdio/browserstack-service/-/browserstack-service-10.0.1.tgz#339c9b41a0bc7fc44d695acf207dbaeffa978163"
+  integrity sha512-HhjXlhmYelEjkSoaYbkk4vPLSqdEmuZugpZ3fLLm0au5aNCHkukc9hoN7KKls+IRsbAOiO3uoPgOkW6jd+PTVA==
   dependencies:
-    "@browserstack/ai-sdk-node" "1.5.17"
     "@bufbuild/protobuf" "^2.5.2"
     "@grpc/grpc-js" "~1.13.5"
     "@percy/appium-app" "^2.0.9"
     "@percy/selenium-webdriver" "^2.2.2"
-    "@percy/webdriverio" "^3.3.4"
+    "@percy/webdriverio" "^3.3.5"
     "@types/gitconfiglocal" "^2.0.1"
-    "@wdio/logger" "^9.0.0"
-    "@wdio/reporter" "^9.0.0"
-    "@wdio/types" "^9.0.0"
+    "@wdio/logger" "^10.0.0"
+    "@wdio/reporter" "^10.0.0"
+    "@wdio/types" "^10.0.0"
     browserstack-local "^1.5.1"
     chalk "^5.6.2"
     csv-writer "^1.6.0"
@@ -2936,7 +2932,8 @@
     tar "^7.5.11"
     undici "^6.24.0"
     uuid "^11.1.0"
-    webdriverio "^9.0.0"
+    webdriver "^10.0.0"
+    webdriverio "^10.0.0"
     winston-transport "^4.5.0"
     yauzl "^3.4.0"
 
@@ -2965,6 +2962,19 @@
     tsx "^4.7.2"
     webdriverio "9.32.0"
     yargs "^17.7.2"
+
+"@wdio/config@10.2.0":
+  version "10.2.0"
+  resolved "https://registry.yarnpkg.com/@wdio/config/-/config-10.2.0.tgz#d6c313446c8249cf067ec54a13d6291d20ef6ec3"
+  integrity sha512-dCsMVpgmyL8fLRQVcxVyYXBG/pgtJeY897+LUxU/Vw+JvJOV2iTycHn5xUD5EehbNsstfxgJwkLCVunhJcbXdg==
+  dependencies:
+    "@wdio/logger" "10.2.0"
+    "@wdio/types" "10.2.0"
+    "@wdio/utils" "10.2.0"
+    deepmerge-ts "^8.0.0"
+    glob "^14.0.2"
+    import-meta-resolve "^4.0.0"
+    jiti "^2.6.1"
 
 "@wdio/config@9.15.0":
   version "9.15.0"
@@ -3027,7 +3037,7 @@
     split2 "^4.1.0"
     stream-buffers "^3.0.2"
 
-"@wdio/logger@10.2.0":
+"@wdio/logger@10.2.0", "@wdio/logger@^10.0.0":
   version "10.2.0"
   resolved "https://registry.yarnpkg.com/@wdio/logger/-/logger-10.2.0.tgz#ff69c82b88b071c887ce82464b1429922fa85c05"
   integrity sha512-C7qpFSA+Zuu/6xbx+ALoEeOiyIWlD02/Llb8ufjypCOpe9rAy77JgAHeQlKYWg7aitRQRt7aG2oeix0mNhTk5A==
@@ -3048,7 +3058,7 @@
     loglevel-plugin-prefix "^0.8.4"
     strip-ansi "^7.1.0"
 
-"@wdio/logger@9.29.1", "@wdio/logger@^9.0.0", "@wdio/logger@^9.1.3", "@wdio/logger@^9.18.0", "@wdio/logger@^9.29.1":
+"@wdio/logger@9.29.1", "@wdio/logger@^9.1.3", "@wdio/logger@^9.18.0", "@wdio/logger@^9.29.1":
   version "9.29.1"
   resolved "https://registry.yarnpkg.com/@wdio/logger/-/logger-9.29.1.tgz#a28ce99a302b3fead8cefedb382dfaad8ed05085"
   integrity sha512-0ZAEIo6PNyMIJPlOGkIgyOJUjcd0pC8/QHlVAAe1c91/IcjZ1X+k0yidXHaboJdN7dq1XPUacmhRdtua0U5EZg==
@@ -3083,6 +3093,11 @@
     "@wdio/utils" "10.2.0"
     mocha "^12.0.2"
 
+"@wdio/protocols@10.2.0":
+  version "10.2.0"
+  resolved "https://registry.yarnpkg.com/@wdio/protocols/-/protocols-10.2.0.tgz#740049fe2100d01bb1c5db11cd52594e4561a3b6"
+  integrity sha512-HuSsvpv7hV8hbhFdlMraz7c+Bpu9O4FiKg2XdztZupj59wx0c7n7YPnZRGEY5yW3/wRt9PfqWkBI0EO81Y+Zqw==
+
 "@wdio/protocols@9.15.0":
   version "9.15.0"
   resolved "https://registry.yarnpkg.com/@wdio/protocols/-/protocols-9.15.0.tgz#e6815f66eedf96761219d40dd2844fd71357b13a"
@@ -3092,6 +3107,13 @@
   version "9.31.5"
   resolved "https://registry.yarnpkg.com/@wdio/protocols/-/protocols-9.31.5.tgz#507925ddffbfbadb98fc592ec7c8cbd0aa5ef494"
   integrity sha512-e4H5exl5xCcITF0y/3zd6pf9kX4TmV8/0nnWDGt4X0KbgDi/+tGqlquZ+YS4YBEPbv95yTqVhnazEsaBiH85Tw==
+
+"@wdio/repl@10.2.0":
+  version "10.2.0"
+  resolved "https://registry.yarnpkg.com/@wdio/repl/-/repl-10.2.0.tgz#467b1275a303a4604d0d7d54724cb43723a65604"
+  integrity sha512-bVx6C9c1LgAzOyWevg796NwghExw28oPLp0NlfYGc0gErxO8wtpvLJGwCYLXQ/V372b2en5H4OZ05QXoGmXOWw==
+  dependencies:
+    "@types/node" "^22.20.4"
 
 "@wdio/repl@9.16.2":
   version "9.16.2"
@@ -3107,7 +3129,7 @@
   dependencies:
     "@types/node" "^20.1.0"
 
-"@wdio/reporter@10.2.0":
+"@wdio/reporter@10.2.0", "@wdio/reporter@^10.0.0":
   version "10.2.0"
   resolved "https://registry.yarnpkg.com/@wdio/reporter/-/reporter-10.2.0.tgz#b84ff6bfa68ccb07fc3939e7227a8c6bdc1a4498"
   integrity sha512-Cd3b9F3uUKEjICh9ClCJZ6x7MNcA5lX9GquylAtAwcSaJ1qmL0P2plVwRexyhybA9TM6sXWAe+0UK9kAS3SDVw==
@@ -3126,17 +3148,6 @@
     "@wdio/logger" "9.15.0"
     "@wdio/types" "9.15.0"
     diff "^7.0.0"
-    object-inspect "^1.12.0"
-
-"@wdio/reporter@^9.0.0":
-  version "9.30.1"
-  resolved "https://registry.yarnpkg.com/@wdio/reporter/-/reporter-9.30.1.tgz#876ae7f62e619a982d7c61dd40858b09a3eb096c"
-  integrity sha512-0whWaLfJtOAy3PzbGUxGrCAGitgaUCMe8qUgAuP2l7ess70AXqvp1wJibw74a/Z2giegJlJiAc4PxS0abs9/tw==
-  dependencies:
-    "@types/node" "^20.1.0"
-    "@wdio/logger" "9.29.1"
-    "@wdio/types" "9.30.1"
-    diff "^8.0.2"
     object-inspect "^1.12.0"
 
 "@wdio/runner@9.15.0":
@@ -3167,7 +3178,7 @@
     easy-table "^1.2.0"
     pretty-ms "^10.0.0"
 
-"@wdio/types@10.2.0":
+"@wdio/types@10.2.0", "@wdio/types@^10.0.0":
   version "10.2.0"
   resolved "https://registry.yarnpkg.com/@wdio/types/-/types-10.2.0.tgz#b1556aaffb4379d990c2cab11aaf4c158a0be2e3"
   integrity sha512-a9qwqHzf0t2ctrXs+qUEhobH/VK0PmeoErCBWdN6DRxhTP8YiXQco4wjTj1z7H4k5xwZYxMT0KC0QzN/e4B73Q==
@@ -3181,14 +3192,7 @@
   dependencies:
     "@types/node" "^20.1.0"
 
-"@wdio/types@9.30.1":
-  version "9.30.1"
-  resolved "https://registry.yarnpkg.com/@wdio/types/-/types-9.30.1.tgz#4451d2ca6773e0629b060e2b06fc9f5b586ab2fa"
-  integrity sha512-umKQDbSmu3/ucUsIA5UUTK5gCWnClyVpWz3fC39044rCXQ3zCd1a3GoJibbAITKiwnPFf2yU3LvTa+C78sh9Lg==
-  dependencies:
-    "@types/node" "^20.1.0"
-
-"@wdio/types@9.32.0", "@wdio/types@^9.0.0":
+"@wdio/types@9.32.0":
   version "9.32.0"
   resolved "https://registry.yarnpkg.com/@wdio/types/-/types-9.32.0.tgz#94ad014e4d4c3ddeea5739663b1b4c0990f4af19"
   integrity sha512-7jMZQ4TGX45bPLgCv9du7mw/Kq7FrjEbQ5vTGg/pUgQy/wSygJ3u4FvPu8FS+DNeQUmvjSPKEUGfl4N+rZjpUg==
@@ -3575,7 +3579,7 @@ aws4@^1.8.0:
   resolved "https://registry.yarnpkg.com/aws4/-/aws4-1.13.0.tgz#d9b802e9bb9c248d7be5f7f5ef178dc3684e9dcc"
   integrity sha512-3AungXC4I8kKsS9PuS4JH2nc+0bVY/mjgrephHTIi8fpEeGsTHBUJeosp0Wc1myYMElmD0B3Oc4XL/HVJ4PV2g==
 
-axios@^1.19.0, axios@^1.7.4:
+axios@^1.19.0:
   version "1.20.0"
   resolved "https://registry.yarnpkg.com/axios/-/axios-1.20.0.tgz#515513445aa60e71d04b6521ca6210829ccb4786"
   integrity sha512-r8aOh8j9cGKpgQAqpzrUHnSIc6a59Y3Xf/cv8sy1DrHCkZHzQGEuoq1tARk6qSyDdtQGSDgpb9kFlruzPvrgwg==
@@ -5826,10 +5830,10 @@ glob@^13.0.0, glob@^13.0.3, glob@^13.0.6:
     minipass "^7.1.3"
     path-scurry "^2.0.2"
 
-glob@^14.0.6:
-  version "14.0.6"
-  resolved "https://registry.yarnpkg.com/glob/-/glob-14.0.6.tgz#40f3f37b4bbd06ad274ba87be801b59dcea71164"
-  integrity sha512-OwXjVP2svY5EyLY75Vek96C8qK43gqrt4xsZ+qSILdnaEiJPXkd62mcfUSNx/TQErQRdu5uM5kF67sfONragKw==
+glob@^14.0.2, glob@^14.0.6:
+  version "14.0.7"
+  resolved "https://registry.yarnpkg.com/glob/-/glob-14.0.7.tgz#ad4672ab744e8dc0e6479e8bdfb74d04c7b0693e"
+  integrity sha512-ob8P0VbyEjcLG2ycNYmzYhZj65kkcN5b7tt5moGhTq3rkXtuU8MB+i0GIzPtLnSHVF2DkK4M+nQRojDvsOGVJw==
   dependencies:
     minimatch "^11.0.5"
     minipass "^7.1.3"
@@ -6075,7 +6079,7 @@ http-signature@~1.2.0:
     jsprim "^1.2.2"
     sshpk "^1.7.0"
 
-https-proxy-agent@9.1.0, https-proxy-agent@^9.0.0:
+https-proxy-agent@9.1.0, https-proxy-agent@^9.0.0, https-proxy-agent@^9.1.0:
   version "9.1.0"
   resolved "https://registry.yarnpkg.com/https-proxy-agent/-/https-proxy-agent-9.1.0.tgz#a9f60f79bc1578c37b166dd7f58b6bcb5c57e44b"
   integrity sha512-ag87y7cJJ9/3+GxFr8Oy4O5faDsGRGnBGsJj/YjOSsSx/5eadKLYTMPlzuR6obgoCDDm0abAAZitXXQkMOPSpA==
@@ -7630,6 +7634,11 @@ node-request-interceptor@^0.6.3:
     headers-utils "^1.2.0"
     strict-event-emitter "^0.1.0"
 
+non-error@^0.1.0:
+  version "0.1.0"
+  resolved "https://registry.yarnpkg.com/non-error/-/non-error-0.1.0.tgz#b78b7d9a67ccb03ac979f9758813336ca7521cf2"
+  integrity sha512-TMB1uHiGsHRGv1uYclfhivcnf0/PdFp2pNqRxXjncaAsjYMoisaQJI+SSZCqRq+VliwRTC8tsMQfmrWjDMhkPQ==
+
 nopt@^10.0.0, nopt@^10.0.1:
   version "10.0.1"
   resolved "https://registry.yarnpkg.com/nopt/-/nopt-10.0.1.tgz#2d53bfda504b31c447967648ba5ea1a44e594d05"
@@ -9085,6 +9094,14 @@ serialize-error@^12.0.0:
   dependencies:
     type-fest "^4.31.0"
 
+serialize-error@^13.0.2:
+  version "13.1.0"
+  resolved "https://registry.yarnpkg.com/serialize-error/-/serialize-error-13.1.0.tgz#43104770da92c6b2dc370851dc44af54f2562992"
+  integrity sha512-FT1EL2Pz7lAWA48I6Qb1qHEvGT9ZGz2pb1sYZ9Dhu2t+RmHN6O12WMu7HzFcqFRQaUWEl3Q+++EYBTrZpCoykQ==
+  dependencies:
+    non-error "^0.1.0"
+    type-fest "^5.4.1"
+
 serialize-javascript@^6.0.2:
   version "6.0.2"
   resolved "https://registry.yarnpkg.com/serialize-javascript/-/serialize-javascript-6.0.2.tgz#defa1e055c83bf6d59ea805d8da862254eb6a6c2"
@@ -9556,6 +9573,11 @@ supports-color@^8.1.1:
   dependencies:
     has-flag "^4.0.0"
 
+tagged-tag@^1.0.0:
+  version "1.0.0"
+  resolved "https://registry.yarnpkg.com/tagged-tag/-/tagged-tag-1.0.0.tgz#a0b5917c2864cba54841495abfa3f6b13edcf4d6"
+  integrity sha512-yEFYrVhod+hdNyx7g5Bnkkb0G6si8HJurOoOEgC8B/O0uXLHlaey/65KRv6cuWBNhBgHKAROVpc7QyYqE5gFng==
+
 tar-fs@^2.1.4:
   version "2.1.4"
   resolved "https://registry.yarnpkg.com/tar-fs/-/tar-fs-2.1.4.tgz#800824dbf4ef06ded9afea4acafe71c67c76b930"
@@ -9872,6 +9894,13 @@ type-fest@^4.2.0, type-fest@^4.31.0, type-fest@^4.41.0:
   resolved "https://registry.yarnpkg.com/type-fest/-/type-fest-4.41.0.tgz#6ae1c8e5731273c2bf1f58ad39cbae2c91a46c58"
   integrity sha512-TeTSQ6H5YHvpqVwBRcnLDCBnDOHWYu7IvGbHT6N8AOymcr9PJGjc1GTtiWZTYg0NCgYwvnYWEkVChQAr9bjfwA==
 
+type-fest@^5.4.1:
+  version "5.10.0"
+  resolved "https://registry.yarnpkg.com/type-fest/-/type-fest-5.10.0.tgz#bf0131fdf662889c94c409d37402e364fb2016f7"
+  integrity sha512-NoSdpq/WEiAg5sjmBkmV/hfxv6HJH4NqPNrqjtSO5CwRmpsDfaf4begxW34KdJykH/l1yHtwBWQkCRdoXO8mPA==
+  dependencies:
+    tagged-tag "^1.0.0"
+
 typed-emitter@^2.0.0:
   version "2.1.0"
   resolved "https://registry.yarnpkg.com/typed-emitter/-/typed-emitter-2.1.0.tgz#ca78e3d8ef1476f228f548d62e04e3d4d3fd77fb"
@@ -9942,10 +9971,10 @@ undici@^6.19.5, undici@^6.20.1, undici@^6.24.0, undici@^6.27.0:
   resolved "https://registry.yarnpkg.com/undici/-/undici-6.29.1.tgz#a3317c5df0236e0633727d9a7bd4f7ed195d8575"
   integrity sha512-EvRlUt/QqAEvXdQeRMYUfwOQsfzpDztykrG2owGEE/rBOBoYv9uF39ZzsNDh4lTFHhTr2XOZjKkYgueD12ZmGA==
 
-undici@^8.11.2, undici@^8.4.1:
-  version "8.12.3"
-  resolved "https://registry.yarnpkg.com/undici/-/undici-8.12.3.tgz#e76a91feee9c275ad0f43bfc0eb632b6124d3bb6"
-  integrity sha512-+fdndUTwBP86cVjihTp21hZHo7d6oj1c/47XPA3lL8mM0XHs+C4EkcjmgRsFnFk2f/UONGDy9ItBItmXsLOQHw==
+undici@^8.11.2, undici@^8.12.3, undici@^8.4.1:
+  version "8.14.0"
+  resolved "https://registry.yarnpkg.com/undici/-/undici-8.14.0.tgz#25f8b8172b69c5f67f1b671522052030451748e6"
+  integrity sha512-MqM6wqORYo0jb1WFUwFKZTFWFz6VeBMPj9op5Hq+RvlrQjISQCyLEfx5+/iqOLWC/LL1HliJ5t0NP1BgYpXeVQ==
 
 unicorn-magic@^0.3.0:
   version "0.3.0"
@@ -10056,11 +10085,6 @@ uuid@10.0.0:
   version "10.0.0"
   resolved "https://registry.yarnpkg.com/uuid/-/uuid-10.0.0.tgz#5a95aa454e6e002725c79055fd42aaba30ca6294"
   integrity sha512-8XkAphELsDnEGrDxUOHB3RGvXz6TeuYSGEZBOjtTtPm2lwhGBjLgOzLHB63IUWfBpNucQjND6d3AOudO+H3RWQ==
-
-uuid@9.0.1:
-  version "9.0.1"
-  resolved "https://registry.yarnpkg.com/uuid/-/uuid-9.0.1.tgz#e188d4c8853cc722220392c424cd637f32293f30"
-  integrity sha512-b+1eJOlsR9K8HJpow9Ok3fiWOWSIcIzXodvv0rQjVoOVNpWMpxf1wZNpt4y9h10odCNrqnYp1OBzRktckBe3sA==
 
 uuid@^11.1.0:
   version "11.1.1"
@@ -10197,6 +10221,23 @@ web-streams-polyfill@^3.0.3:
   resolved "https://registry.yarnpkg.com/web-streams-polyfill/-/web-streams-polyfill-3.3.3.tgz#2073b91a2fdb1fbfbd401e7de0ac9f8214cecb4b"
   integrity sha512-d2JWLCivmZYTSIoge9MsgFCZrt571BikcWGYkjC1khllbTeDlGqZ2D8vD8E/lJa8WGWbb7Plm8/XJYV7IJHZZw==
 
+webdriver@10.2.0, webdriver@^10.0.0:
+  version "10.2.0"
+  resolved "https://registry.yarnpkg.com/webdriver/-/webdriver-10.2.0.tgz#68d271b8ac80dae8d45d67e6cae1d08745544526"
+  integrity sha512-RV2+j+CAgJgJb59QliIqMik2DmP4l9dW38tDSmzWdilonCAxM5fKZAydpBt6CNlToG0jqpZ9nL3Mo6YnQh/xqw==
+  dependencies:
+    "@types/node" "^22.20.4"
+    "@types/ws" "^8.5.3"
+    "@wdio/config" "10.2.0"
+    "@wdio/logger" "10.2.0"
+    "@wdio/protocols" "10.2.0"
+    "@wdio/types" "10.2.0"
+    "@wdio/utils" "10.2.0"
+    deepmerge-ts "^8.0.0"
+    https-proxy-agent "^9.1.0"
+    undici "^8.12.3"
+    ws "^8.21.0"
+
 webdriver@9.15.0:
   version "9.15.0"
   resolved "https://registry.yarnpkg.com/webdriver/-/webdriver-9.15.0.tgz#95c01e3379b322706476869a25bb4409951bafdd"
@@ -10261,7 +10302,7 @@ webdriverio@9.15.0:
     urlpattern-polyfill "^10.0.0"
     webdriver "9.15.0"
 
-webdriverio@9.32.0, webdriverio@^9.0.0:
+webdriverio@9.32.0:
   version "9.32.0"
   resolved "https://registry.yarnpkg.com/webdriverio/-/webdriverio-9.32.0.tgz#985e3032b86319bb534d0c0cb0a8272c9d98ae0f"
   integrity sha512-A7r7SnvZ6eEJROIWAG6GMOlV82W2Pl7FDjXLn/tJ4L8BEc3yjCrDWzY4EB9i4MtPZwlNZoHgNV9fYYKn7JWAew==
@@ -10291,6 +10332,35 @@ webdriverio@9.32.0, webdriverio@^9.0.0:
     serialize-error "^12.0.0"
     urlpattern-polyfill "^10.0.0"
     webdriver "9.32.0"
+
+webdriverio@^10.0.0:
+  version "10.2.0"
+  resolved "https://registry.yarnpkg.com/webdriverio/-/webdriverio-10.2.0.tgz#9ecef48e110cab74775310a654734a9153ce7e3d"
+  integrity sha512-efmXasjo/+tWN+C5HCqsaPIJDJLH7smua1aeizL/DoEDg7f4YYVLgD9Zhav9DYrrouag9C04Mmj6bo6a2KA3hA==
+  dependencies:
+    "@types/node" "^22.20.4"
+    "@types/sinonjs__fake-timers" "^15.0.1"
+    "@wdio/config" "10.2.0"
+    "@wdio/logger" "10.2.0"
+    "@wdio/protocols" "10.2.0"
+    "@wdio/repl" "10.2.0"
+    "@wdio/types" "10.2.0"
+    "@wdio/utils" "10.2.0"
+    archiver "^8.0.0"
+    aria-query "^5.3.0"
+    cheerio "^1.0.0-rc.12"
+    css-shorthand-properties "^1.1.1"
+    css-value "^0.0.1"
+    grapheme-splitter "^1.0.4"
+    htmlfy "^0.8.1"
+    is-plain-obj "^4.1.0"
+    jszip "^3.10.1"
+    lodash.clonedeep "^4.5.0"
+    query-selector-shadow-dom "^1.0.1"
+    rgb2hex "0.2.5"
+    serialize-error "^13.0.2"
+    urlpattern-polyfill "^10.0.0"
+    webdriver "10.2.0"
 
 webidl-conversions@^3.0.0:
   version "3.0.1"
