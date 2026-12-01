@@ -2547,9 +2547,9 @@
   integrity sha512-C5Mc6rdnsaJDjO3UpGW/CQTHtCKaYlScZTly4JIu97Jxo/odCiH0ITnDXSJPTOrEKk/ycSZ0AOgTmkDtkOsvIA==
 
 "@tsconfig/node14@^14.1.0":
-  version "14.1.9"
-  resolved "https://registry.yarnpkg.com/@tsconfig/node14/-/node14-14.1.9.tgz#0f498184cc88e3c8aa2fba699381d7d78489f537"
-  integrity sha512-LJcGO+hCMHqM+ZkqbLrIvhm7aIZDyFUFHDI3xLhrOI+iXHh+BooSlCgK8QevDIOjjuliNNI4/KeZFSRXOCnNKQ==
+  version "14.1.10"
+  resolved "https://registry.yarnpkg.com/@tsconfig/node14/-/node14-14.1.10.tgz#3ca3fdec83ada6b6cf7b53f25198b10a41d544cb"
+  integrity sha512-9b+RBUsLHwnJgBsVIpH147+J7MVsP9pU1RvJl1352HkmtnES4AaDJrVd94YhUtNg+NaGyoOejWq5o7T++0wPhg==
 
 "@tsconfig/recommended@^1.0.13":
   version "1.0.13"
